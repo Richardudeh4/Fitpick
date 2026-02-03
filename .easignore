@@ -1,0 +1,14 @@
+# EAS Build: only upload project files (same as .gitignore plus extras)
+# Run: cd /Users/libertyelectronics/Desktop/Richardclothing && eas build ...
+
+.cursor/
+.git/
+node_modules/
+.expo/
+dist/
+web-build/
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store

@@ -1,0 +1,54 @@
+{
+  "expo": {
+    "name": "Fitpick",
+    "slug": "fitpick",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/woman.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "extra": {
+      "openaiApiKey": "",
+      "openaiUrl": "https://api.groq.com/openai/v1",
+      "eas": {
+        "projectId": "b573fe1e-3dfe-436e-abc0-6bd9631da88e"
+      }
+    },
+    "splash": {
+      "image": "./assets/wardrobe.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.udeh.fitpick",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.READ_CALENDAR",
+        "android.permission.WRITE_CALENDAR"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "owner": "udeh",
+    "plugins": [
+      [
+        "expo-calendar",
+        {
+          "calendarPermission": "Fitpick uses your calendar to add your planned outfits so you see them in Apple Calendar or Google Calendar."
+        }
+      ]
+    ]
+  }
+}
