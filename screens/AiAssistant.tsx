@@ -70,7 +70,7 @@ const AiAssistant = () => {
         }
     ];
 
-    const OpenAiApiKey = Constants.expoConfig?.extra?.openaiApiKey as string  | undefined;
+    const OpenAiApiKey = process.env.EXPO_PUBLIC_OPENAI_API_KEY as string;
     const OpenAiUrl =  `${Constants.expoConfig?.extra?.openaiUrl}/chat/completions` as string;
 
     const handleSend = async() => {
